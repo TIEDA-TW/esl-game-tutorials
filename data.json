@@ -531,6 +531,16 @@
  },
  {
   "b": "其他",
+  "n": "字母島大冒險",
+  "pg": "",
+  "id": "561eacf697",
+  "sec": 94,
+  "mb": 5.1,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/diorama-alphabet/"
+ },
+ {
+  "b": "其他",
   "n": "寵物聲波探險",
   "pg": "",
   "id": "002d41f6a4",
@@ -601,6 +611,16 @@
  },
  {
   "b": "其他",
+  "n": "星園救援隊",
+  "pg": "",
+  "id": "2218da5945",
+  "sec": 77,
+  "mb": 4.6,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/letter-cipher-rescue/"
+ },
+ {
+  "b": "其他",
   "n": "星語神殿",
   "pg": "",
   "id": "730cb7b1c9",
@@ -621,6 +641,16 @@
  },
  {
   "b": "其他",
+  "n": "星際命運舞台",
+  "pg": "",
+  "id": "5a9a0bb2f4",
+  "sec": 92,
+  "mb": 5.8,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/grid-luck-reversal/"
+ },
+ {
+  "b": "其他",
   "n": "晶礦守護戰",
   "pg": "",
   "id": "81da00efc8",
@@ -631,6 +661,16 @@
  },
  {
   "b": "其他",
+  "n": "果凍自然發音島",
+  "pg": "",
+  "id": "12e5810470",
+  "sec": 83,
+  "mb": 5.2,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/slime-slice/"
+ },
+ {
+  "b": "其他",
   "n": "森林棋遇記",
   "pg": "",
   "id": "024f27673e",
@@ -638,6 +678,16 @@
   "mb": 5.4,
   "k": "",
   "u": "https://esl-game-portal.pages.dev/games/animal-english-xiangqi/"
+ },
+ {
+  "b": "其他",
+  "n": "極速拍擊",
+  "pg": "",
+  "id": "24f4d2475a",
+  "sec": 86,
+  "mb": 4.9,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/dynamic-rapid-strike-arena/"
  },
  {
   "b": "其他",
