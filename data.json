@@ -661,6 +661,16 @@
  },
  {
   "b": "P8",
+  "n": "單字祕境（新版）",
+  "pg": "4–7、12–13、29",
+  "id": "36ab57523c",
+  "sec": 95,
+  "mb": 6.4,
+  "k": "",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p8-word-quest-v9x2f/"
+ },
+ {
+  "b": "P8",
   "n": "單字祕境（遊戲入口站版）",
   "pg": "",
   "id": "e5155b9d84",
@@ -908,6 +918,86 @@
   "mb": 4.7,
   "k": "",
   "u": "https://esl-t2-u7rw.pages.dev/t2-4-wooden-dollhouse-h6wsj/"
+ },
+ {
+  "b": "T2-5",
+  "n": "HD2D果凍失蹤偵探",
+  "pg": "10–17",
+  "id": "ea26af8f95",
+  "sec": 85,
+  "mb": 7.5,
+  "k": "",
+  "u": "https://esl-t2-u7rw.pages.dev/t2-5-hd2d-jello-detective-u26e3/"
+ },
+ {
+  "b": "T2-5",
+  "n": "小芽兵團做家事",
+  "pg": "2–9",
+  "id": "8dc8c35e44",
+  "sec": 90,
+  "mb": 6.0,
+  "k": "",
+  "u": "https://esl-t2-u7rw.pages.dev/t2-5-sprout-squad-chores-t9sht/"
+ },
+ {
+  "b": "T3-1",
+  "n": "塗鴉滑板文法跑酷",
+  "pg": "10–17",
+  "id": "3c62656c50",
+  "sec": 99,
+  "mb": 7.4,
+  "k": "",
+  "u": "https://esl-t3-5c84.pages.dev/t3-1-graffiti-skate-grammar-2c389/"
+ },
+ {
+  "b": "T3-1",
+  "n": "夢幻湖畔的一天",
+  "pg": "2–9",
+  "id": "389bd7f2e7",
+  "sec": 90,
+  "mb": 6.3,
+  "k": "",
+  "u": "https://esl-t3-5c84.pages.dev/t3-1-dream-lake-day-936bv/"
+ },
+ {
+  "b": "T3-2",
+  "n": "馬卡龍摺紙學校",
+  "pg": "2–9",
+  "id": "cacc6a4269",
+  "sec": 84,
+  "mb": 4.2,
+  "k": "",
+  "u": "https://esl-t3-5c84.pages.dev/t3-2-macaron-origami-school-a4gg6/"
+ },
+ {
+  "b": "T3-3",
+  "n": "午餐收銀台",
+  "pg": "4–11",
+  "id": "37c8429d3b",
+  "sec": 103,
+  "mb": 5.4,
+  "k": "",
+  "u": "https://esl-t3-5c84.pages.dev/t3-3-lunch-cashier-8m7uq/"
+ },
+ {
+  "b": "T3-4",
+  "n": "Q版心情體育館",
+  "pg": "2–9",
+  "id": "21ab72786a",
+  "sec": 85,
+  "mb": 7.4,
+  "k": "",
+  "u": "https://esl-t3-5c84.pages.dev/t3-4-anime-feelings-gym-7zkge/"
+ },
+ {
+  "b": "T3-5",
+  "n": "眨眼數據實驗室",
+  "pg": "2–9",
+  "id": "f9e5ac5bc7",
+  "sec": 96,
+  "mb": 7.1,
+  "k": "",
+  "u": "https://esl-t3-5c84.pages.dev/t3-5-blink-data-lab-kdwna/"
  },
  {
   "b": "其他",
