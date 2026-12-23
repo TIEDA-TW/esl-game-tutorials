@@ -731,6 +731,26 @@
  },
  {
   "b": "P9",
+  "n": "小鎮大冒險",
+  "pg": "2–5",
+  "id": "80cbba01b9",
+  "sec": 97,
+  "mb": 5.8,
+  "k": "",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p9-around-the-town-3trhs/"
+ },
+ {
+  "b": "P9",
+  "n": "手勢AR單字搶牌桌遊",
+  "pg": "22",
+  "id": "5fd9cb51ef",
+  "sec": 96,
+  "mb": 4.8,
+  "k": "鏡頭手勢",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p9-word-grab-ar-4ffb3/"
+ },
+ {
+  "b": "P9",
   "n": "海底美語大冒險",
   "pg": "2–12",
   "id": "ea762a7867",
@@ -758,6 +778,36 @@
   "mb": 9.1,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P9_frog_river_game/"
+ },
+ {
+  "b": "P9",
+  "n": "蜜蜂音節節拍",
+  "pg": "6–7",
+  "id": "7d608c1cb9",
+  "sec": 104,
+  "mb": 5.5,
+  "k": "拍手",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p9-buzzy-beat-hive-jcmvz/"
+ },
+ {
+  "b": "P9",
+  "n": "開閉音節小鎮",
+  "pg": "8–9",
+  "id": "9b9714865b",
+  "sec": 90,
+  "mb": 5.1,
+  "k": "",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p9-syllable-town-6r6nq/"
+ },
+ {
+  "b": "T1-1",
+  "n": "霓虹夜巴士",
+  "pg": "2–8",
+  "id": "09b81b2bc6",
+  "sec": 101,
+  "mb": 6.8,
+  "k": "",
+  "u": "https://esl-t1-45gt.pages.dev/t1-1-neon-night-bus-eeu6q/"
  },
  {
   "b": "其他",
