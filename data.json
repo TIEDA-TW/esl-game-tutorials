@@ -271,6 +271,16 @@
  },
  {
   "b": "V8",
+  "n": "像素動物塔防",
+  "pg": "10–15",
+  "id": "7ef480207a",
+  "sec": 101,
+  "mb": 6.7,
+  "k": "",
+  "u": "https://esl-v7-9-s8n8.pages.dev/v8-pixel-animal-tower-defense-w8g66/"
+ },
+ {
+  "b": "V8",
   "n": "全像字母動物園",
   "pg": "2–9",
   "id": "6db2d611d5",
@@ -288,6 +298,26 @@
   "mb": 5.7,
   "k": "鏡頭手勢",
   "u": "https://yehchenhsuan.github.io/V8_bubble_pop/"
+ },
+ {
+  "b": "V9",
+  "n": "峽谷小鎮兜風",
+  "pg": "2–11",
+  "id": "1a8fe869a2",
+  "sec": 97,
+  "mb": 8.9,
+  "k": "",
+  "u": "https://esl-v7-9-s8n8.pages.dev/v9-canyon-town-drive-bgqdj/"
+ },
+ {
+  "b": "V9",
+  "n": "擬真城市交通",
+  "pg": "12–17",
+  "id": "36f45b7a6b",
+  "sec": 99,
+  "mb": 6.5,
+  "k": "",
+  "u": "https://esl-v7-9-s8n8.pages.dev/v9-photoreal-city-traffic-2azce/"
  },
  {
   "b": "V9",
@@ -321,6 +351,26 @@
  },
  {
   "b": "P1",
+  "n": "立體書公園密室逃脫",
+  "pg": "2–11",
+  "id": "000dc0e215",
+  "sec": 103,
+  "mb": 5.7,
+  "k": "",
+  "u": "https://esl-p1-3-4jmg.pages.dev/p1-popup-park-escape-urhxn/"
+ },
+ {
+  "b": "P1",
+  "n": "紙劇場動物動作秀",
+  "pg": "6–7",
+  "id": "bb064acfbf",
+  "sec": 105,
+  "mb": 5.2,
+  "k": "",
+  "u": "https://esl-p1-3-4jmg.pages.dev/p1-paper-park-action-show-yrzq7/"
+ },
+ {
+  "b": "P1",
   "n": "萌蛙過河單字大冒險",
   "pg": "4–7",
   "id": "508ff09586",
@@ -338,6 +388,16 @@
   "mb": 7.5,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P2_skating_bunny_game/"
+ },
+ {
+  "b": "P2",
+  "n": "方塊小鎮的一天",
+  "pg": "2–7",
+  "id": "8eb6efe780",
+  "sec": 99,
+  "mb": 5.5,
+  "k": "",
+  "u": "https://esl-p1-3-4jmg.pages.dev/p2-voxel-josh-day-jeq86/"
  },
  {
   "b": "P2",
