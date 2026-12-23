@@ -366,7 +366,7 @@
   "id": "bb064acfbf",
   "sec": 105,
   "mb": 5.2,
-  "k": "",
+  "k": "鏡頭手勢",
   "u": "https://esl-p1-3-4jmg.pages.dev/p1-paper-park-action-show-yrzq7/"
  },
  {
@@ -611,6 +611,16 @@
  },
  {
   "b": "P7",
+  "n": "指令八面骰反轉教室",
+  "pg": "2–5",
+  "id": "4bd099d50e",
+  "sec": 101,
+  "mb": 7.0,
+  "k": "",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p7-command-dice-classroom-mpvp8/"
+ },
+ {
+  "b": "P7",
   "n": "海底美語大冒險",
   "pg": "4–12",
   "id": "6022191094",
@@ -628,6 +638,16 @@
   "mb": 8.6,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P7_frog_river_game/"
+ },
+ {
+  "b": "P8",
+  "n": "動物樂園",
+  "pg": "2–7",
+  "id": "8d3d1686f1",
+  "sec": 96,
+  "mb": 4.3,
+  "k": "",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p8-abc-animals-6vd3j/"
  },
  {
   "b": "P8",
@@ -671,6 +691,16 @@
  },
  {
   "b": "P8",
+  "n": "自然發音彈弓競技場",
+  "pg": "8–9、14–23",
+  "id": "2e5f7861aa",
+  "sec": 87,
+  "mb": 5.2,
+  "k": "鏡頭手勢",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p8-phonics-sling-zr7u2/"
+ },
+ {
+  "b": "P8",
   "n": "萌蛙過河單字大冒險",
   "pg": "8–13",
   "id": "b523d4b14f",
@@ -678,6 +708,16 @@
   "mb": 8.4,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P8_frog_river_game/"
+ },
+ {
+  "b": "P9",
+  "n": "交通小鎮",
+  "pg": "12–13",
+  "id": "59decfbca0",
+  "sec": 99,
+  "mb": 5.6,
+  "k": "",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p9-vehicle-town-bhvxw/"
  },
  {
   "b": "P9",
@@ -698,6 +738,16 @@
   "mb": 7.0,
   "k": "鏡頭手勢",
   "u": "https://yehchenhsuan.github.io/P9_mighty_fish_game/"
+ },
+ {
+  "b": "P9",
+  "n": "發音魔法島",
+  "pg": "10–16",
+  "id": "4e75a0277a",
+  "sec": 99,
+  "mb": 6.6,
+  "k": "",
+  "u": "https://esl-p7-9-rd6p.pages.dev/p9-phonics-magic-island-gm6du/"
  },
  {
   "b": "P9",
