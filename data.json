@@ -25,7 +25,7 @@
   "pg": "2–11",
   "id": "2657000bdf",
   "sec": 286,
-  "mb": 31.9,
+  "mb": 24.1,
   "k": "",
   "u": "https://esl-v1-3-9wth.pages.dev/v1-forest-animal-boardgame-8uxhx/"
  },
@@ -375,7 +375,7 @@
   "pg": "4–7",
   "id": "508ff09586",
   "sec": 101,
-  "mb": 8.4,
+  "mb": 6.4,
   "k": "",
   "u": "https://yehchenhsuan.github.io/frog_river_game/"
  },
@@ -425,7 +425,7 @@
   "pg": "4–9",
   "id": "b6c12c5277",
   "sec": 99,
-  "mb": 8.2,
+  "mb": 6.3,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P2_frog_river_game/"
  },
@@ -435,7 +435,7 @@
   "pg": "4–12",
   "id": "99513b8425",
   "sec": 107,
-  "mb": 7.8,
+  "mb": 6.1,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P3_skating_bunny_game/"
  },
@@ -465,7 +465,7 @@
   "pg": "4–12",
   "id": "23e80dd45b",
   "sec": 101,
-  "mb": 8.6,
+  "mb": 6.5,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P3_frog_river_game/"
  },
@@ -505,7 +505,7 @@
   "pg": "4–12",
   "id": "40f5055af6",
   "sec": 102,
-  "mb": 8.8,
+  "mb": 6.6,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P4_frog_river_game/"
  },
@@ -545,7 +545,7 @@
   "pg": "4–9",
   "id": "0b89ba765d",
   "sec": 102,
-  "mb": 8.5,
+  "mb": 6.5,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P5_frog_river_game/"
  },
@@ -585,7 +585,7 @@
   "pg": "4–12",
   "id": "995ec48eaa",
   "sec": 97,
-  "mb": 8.3,
+  "mb": 6.3,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P6_frog_river_game/"
  },
@@ -635,7 +635,7 @@
   "pg": "4–12",
   "id": "61decde7d1",
   "sec": 101,
-  "mb": 8.6,
+  "mb": 6.5,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P7_frog_river_game/"
  },
@@ -655,7 +655,7 @@
   "pg": "4–7, 12–13, 29",
   "id": "c317ea8660",
   "sec": 99,
-  "mb": 8.0,
+  "mb": 5.9,
   "k": "",
   "u": "https://yehchenhsuan.github.io/DEV_Word_Quest/"
  },
@@ -665,7 +665,7 @@
   "pg": "",
   "id": "e5155b9d84",
   "sec": 99,
-  "mb": 8.1,
+  "mb": 5.9,
   "k": "",
   "u": "https://esl-game-portal.pages.dev/games/word-quest/"
  },
@@ -705,7 +705,7 @@
   "pg": "8–13",
   "id": "b523d4b14f",
   "sec": 98,
-  "mb": 8.4,
+  "mb": 6.4,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P8_frog_river_game/"
  },
@@ -775,7 +775,7 @@
   "pg": "2–12",
   "id": "8645b9bfea",
   "sec": 103,
-  "mb": 9.1,
+  "mb": 6.8,
   "k": "",
   "u": "https://yehchenhsuan.github.io/P9_frog_river_game/"
  },
@@ -860,12 +860,62 @@
   "u": "https://esl-t1-45gt.pages.dev/t1-5-ai-robot-classroom-x8nzu/"
  },
  {
+  "b": "T2-1",
+  "n": "Amber的全家福（全家福3D教室）",
+  "pg": "2–5",
+  "id": "a7bcefd843",
+  "sec": 100,
+  "mb": 5.7,
+  "k": "",
+  "u": "https://esl-t2-u7rw.pages.dev/t2-1-student-spotlights-3d-b-q8n3u/"
+ },
+ {
+  "b": "T2-1",
+  "n": "Luis家族樹大冒險",
+  "pg": "6–9",
+  "id": "33494401d4",
+  "sec": 101,
+  "mb": 5.5,
+  "k": "",
+  "u": "https://esl-t2-u7rw.pages.dev/t2-1-luis-family-tree-3d-hh48s/"
+ },
+ {
+  "b": "T2-2",
+  "n": "黃昏小鎮我的家",
+  "pg": "2–9",
+  "id": "978ffbfaf0",
+  "sec": 100,
+  "mb": 6.2,
+  "k": "",
+  "u": "https://esl-t2-u7rw.pages.dev/t2-2-golden-street-houses-jrsq3/"
+ },
+ {
+  "b": "T2-3",
+  "n": "日常電腦小教室",
+  "pg": "2–8",
+  "id": "b028793465",
+  "sec": 97,
+  "mb": 4.8,
+  "k": "",
+  "u": "https://esl-t2-u7rw.pages.dev/t2-3-cozy-computer-room-z9rtk/"
+ },
+ {
+  "b": "T2-4",
+  "n": "木頭娃娃屋",
+  "pg": "2–8",
+  "id": "e23051048b",
+  "sec": 101,
+  "mb": 4.7,
+  "k": "",
+  "u": "https://esl-t2-u7rw.pages.dev/t2-4-wooden-dollhouse-h6wsj/"
+ },
+ {
   "b": "其他",
   "n": "光軌",
   "pg": "",
   "id": "3f94b1a20f",
   "sec": 82,
-  "mb": 10.8,
+  "mb": 7.8,
   "k": "",
   "u": "https://yehchenhsuan.github.io/DEV_Neon_Relay/"
  },
@@ -875,7 +925,7 @@
   "pg": "",
   "id": "50bcf5e39b",
   "sec": 93,
-  "mb": 14.5,
+  "mb": 10.5,
   "k": "",
   "u": "https://esl-game-portal.pages.dev/games/neon-relay/"
  },
@@ -895,7 +945,7 @@
   "pg": "",
   "id": "9fd8fb58ec",
   "sec": 99,
-  "mb": 9.3,
+  "mb": 7.1,
   "k": "",
   "u": "https://esl-game-portal.pages.dev/games/action-mimic-verb-runner/"
  },
@@ -945,7 +995,7 @@
   "pg": "",
   "id": "f1f089e64a",
   "sec": 113,
-  "mb": 8.2,
+  "mb": 6.5,
   "k": "",
   "u": "https://esl-game-portal.pages.dev/games/adventure-board/"
  },
@@ -1025,7 +1075,7 @@
   "pg": "",
   "id": "167b220d56",
   "sec": 95,
-  "mb": 9.9,
+  "mb": 7.5,
   "k": "鏡頭手勢",
   "u": "https://esl-game-portal.pages.dev/games/finger-blitz/"
  },
@@ -1045,7 +1095,7 @@
   "pg": "",
   "id": "0b411104fc",
   "sec": 96,
-  "mb": 10.5,
+  "mb": 7.9,
   "k": "",
   "u": "https://esl-game-portal.pages.dev/games/voxel-word-rally/"
  },
@@ -1085,7 +1135,7 @@
   "pg": "",
   "id": "730cb7b1c9",
   "sec": 78,
-  "mb": 7.9,
+  "mb": 5.9,
   "k": "開口說",
   "u": "https://esl-game-portal.pages.dev/games/celestial-lexicon/"
  },
@@ -1095,7 +1145,7 @@
   "pg": "",
   "id": "b660f1e84b",
   "sec": 104,
-  "mb": 16.1,
+  "mb": 12.1,
   "k": "鏡頭手勢",
   "u": "https://esl-game-portal.pages.dev/games/astro-rudder/"
  },
@@ -1125,7 +1175,7 @@
   "pg": "",
   "id": "2a1e4661de",
   "sec": 105,
-  "mb": 12.4,
+  "mb": 9.0,
   "k": "開口說",
   "u": "https://esl-game-portal.pages.dev/games/sleeping-queens/"
  },
@@ -1165,7 +1215,7 @@
   "pg": "",
   "id": "681b849323",
   "sec": 102,
-  "mb": 7.9,
+  "mb": 6.2,
   "k": "開口說",
   "u": "https://esl-game-portal.pages.dev/games/pig-pile-farm/"
  },
@@ -1225,7 +1275,7 @@
   "pg": "",
   "id": "5ae6cf63ea",
   "sec": 118,
-  "mb": 12.0,
+  "mb": 9.2,
   "k": "",
   "u": "https://yehchenhsuan.github.io/3d-museum-games/"
  },
