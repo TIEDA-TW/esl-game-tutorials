@@ -211,6 +211,16 @@
  },
  {
   "b": "V6",
+  "n": "寵物店偵探",
+  "pg": "4–9",
+  "id": "5d44f4d7bc",
+  "sec": 97,
+  "mb": 6.0,
+  "k": "",
+  "u": "https://esl-v4-6-djt7.pages.dev/v6-pet-shop-detective-xgffd/"
+ },
+ {
+  "b": "V6",
   "n": "視訊單字泡泡破破樂",
   "pg": "",
   "id": "a3b8f62641",
@@ -231,6 +241,16 @@
  },
  {
   "b": "V7",
+  "n": "卡通熱氣球字母",
+  "pg": "8–11",
+  "id": "86a6b5fcca",
+  "sec": 103,
+  "mb": 7.2,
+  "k": "",
+  "u": "https://esl-v7-9-s8n8.pages.dev/v7-toon-balloon-alphabet-axjz5/"
+ },
+ {
+  "b": "V7",
   "n": "視訊單字泡泡破破樂",
   "pg": "",
   "id": "442ba47f69",
@@ -238,6 +258,26 @@
   "mb": 5.7,
   "k": "鏡頭手勢",
   "u": "https://yehchenhsuan.github.io/V7_bubble_pop/"
+ },
+ {
+  "b": "V7",
+  "n": "黑板指令疊疊樂",
+  "pg": "2–7",
+  "id": "10b582bf62",
+  "sec": 105,
+  "mb": 5.5,
+  "k": "",
+  "u": "https://esl-v7-9-s8n8.pages.dev/v7-chalkboard-rule-tower-uafu6/"
+ },
+ {
+  "b": "V8",
+  "n": "全像字母動物園",
+  "pg": "2–9",
+  "id": "6db2d611d5",
+  "sec": 103,
+  "mb": 7.3,
+  "k": "",
+  "u": "https://esl-v7-9-s8n8.pages.dev/v8-hologram-abc-zoo-bngt8/"
  },
  {
   "b": "V8",
