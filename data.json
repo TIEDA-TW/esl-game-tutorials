@@ -521,6 +521,16 @@
  },
  {
   "b": "其他",
+  "n": "地窖自然發音雙人拆彈",
+  "pg": "",
+  "id": "a74de2f1a7",
+  "sec": 90,
+  "mb": 6.3,
+  "k": "開口說",
+  "u": "https://esl-game-portal.pages.dev/games/vault-phonics/"
+ },
+ {
+  "b": "其他",
   "n": "奇幻字語棋",
   "pg": "",
   "id": "dd9011642f",
@@ -621,6 +631,16 @@
  },
  {
   "b": "其他",
+  "n": "文藝復興工坊詞性鍛造",
+  "pg": "",
+  "id": "f83aaeb7e9",
+  "sec": 88,
+  "mb": 6.6,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/renaissance-vault/"
+ },
+ {
+  "b": "其他",
   "n": "方塊拉力賽",
   "pg": "",
   "id": "0b411104fc",
@@ -628,6 +648,16 @@
   "mb": 10.5,
   "k": "",
   "u": "https://esl-game-portal.pages.dev/games/voxel-word-rally/"
+ },
+ {
+  "b": "其他",
+  "n": "星光探險島",
+  "pg": "",
+  "id": "0223e950a9",
+  "sec": 90,
+  "mb": 6.5,
+  "k": "鏡頭手勢",
+  "u": "https://esl-game-portal.pages.dev/games/starlight-island/"
  },
  {
   "b": "其他",
@@ -688,6 +718,16 @@
   "mb": 6.1,
   "k": "",
   "u": "https://esl-game-portal.pages.dev/games/resource-raid-defense/"
+ },
+ {
+  "b": "其他",
+  "n": "月光王庭",
+  "pg": "",
+  "id": "2a1e4661de",
+  "sec": 105,
+  "mb": 12.4,
+  "k": "開口說",
+  "u": "https://esl-game-portal.pages.dev/games/sleeping-queens/"
  },
  {
   "b": "其他",
