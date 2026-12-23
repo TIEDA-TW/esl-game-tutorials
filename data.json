@@ -441,6 +441,46 @@
  },
  {
   "b": "其他",
+  "n": "動物方程式",
+  "pg": "",
+  "id": "0c25a19d16",
+  "sec": 104,
+  "mb": 6.3,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/animal-equation-game/"
+ },
+ {
+  "b": "其他",
+  "n": "動詞跑酷大冒險",
+  "pg": "",
+  "id": "9fd8fb58ec",
+  "sec": 99,
+  "mb": 9.3,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/action-mimic-verb-runner/"
+ },
+ {
+  "b": "其他",
+  "n": "奇幻字語棋",
+  "pg": "",
+  "id": "dd9011642f",
+  "sec": 116,
+  "mb": 7.8,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/spellbound-board/"
+ },
+ {
+  "b": "其他",
+  "n": "奇幻立體桌遊",
+  "pg": "",
+  "id": "f1f089e64a",
+  "sec": 113,
+  "mb": 8.2,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/adventure-board/"
+ },
+ {
+  "b": "其他",
   "n": "寵物聲波探險",
   "pg": "",
   "id": "002d41f6a4",
@@ -508,6 +548,36 @@
   "mb": 7.9,
   "k": "開口說",
   "u": "https://esl-game-portal.pages.dev/games/celestial-lexicon/"
+ },
+ {
+  "b": "其他",
+  "n": "星際光速舵手",
+  "pg": "",
+  "id": "b660f1e84b",
+  "sec": 104,
+  "mb": 16.1,
+  "k": "鏡頭手勢",
+  "u": "https://esl-game-portal.pages.dev/games/astro-rudder/"
+ },
+ {
+  "b": "其他",
+  "n": "晶礦守護戰",
+  "pg": "",
+  "id": "81da00efc8",
+  "sec": 90,
+  "mb": 6.1,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/resource-raid-defense/"
+ },
+ {
+  "b": "其他",
+  "n": "森林棋遇記",
+  "pg": "",
+  "id": "024f27673e",
+  "sec": 96,
+  "mb": 5.4,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/animal-english-xiangqi/"
  },
  {
   "b": "其他",
