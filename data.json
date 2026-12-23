@@ -11,6 +11,16 @@
  },
  {
   "b": "V1",
+  "n": "動物變身大冒險",
+  "pg": "4–9",
+  "id": "d47ea0fd09",
+  "sec": 88,
+  "mb": 5.9,
+  "k": "",
+  "u": "https://yehchenhsuan.github.io/V1_Wild_Switch/"
+ },
+ {
+  "b": "V1",
   "n": "森林動物大富翁",
   "pg": "2–11",
   "id": "2657000bdf",
@@ -31,6 +41,26 @@
  },
  {
   "b": "V2",
+  "n": "手勢默契大作戰",
+  "pg": "8–9",
+  "id": "a0beacaaa9",
+  "sec": 83,
+  "mb": 4.9,
+  "k": "鏡頭手勢",
+  "u": "https://yehchenhsuan.github.io/V2_Gesture_Showdown/"
+ },
+ {
+  "b": "V2",
+  "n": "晨間時鐘作息大冒險",
+  "pg": "4–7",
+  "id": "a29361c5e9",
+  "sec": 100,
+  "mb": 6.8,
+  "k": "鏡頭手勢",
+  "u": "https://yehchenhsuan.github.io/V2_Daily_Routine/"
+ },
+ {
+  "b": "V2",
   "n": "視訊單字泡泡破破樂",
   "pg": "",
   "id": "d60c08a572",
@@ -48,6 +78,26 @@
   "mb": 5.8,
   "k": "鏡頭手勢",
   "u": "https://yehchenhsuan.github.io/V3_bubble_pop/"
+ },
+ {
+  "b": "V3",
+  "n": "魔幻混色實驗室",
+  "pg": "10–11",
+  "id": "cc143be433",
+  "sec": 103,
+  "mb": 6.6,
+  "k": "鏡頭手勢",
+  "u": "https://yehchenhsuan.github.io/V3_color_mixing_lab/"
+ },
+ {
+  "b": "V4",
+  "n": "牧場救援大冒險",
+  "pg": "10–11",
+  "id": "938cdb126d",
+  "sec": 77,
+  "mb": 4.8,
+  "k": "",
+  "u": "https://yehchenhsuan.github.io/V4_Farm_Rescue_3D/"
  },
  {
   "b": "V4",
@@ -158,6 +208,16 @@
   "mb": 6.9,
   "k": "鏡頭手勢",
   "u": "https://yehchenhsuan.github.io/P2_mighty_fish_game/"
+ },
+ {
+  "b": "P2",
+  "n": "猜字大挑戰3D",
+  "pg": "",
+  "id": "69be8a60cc",
+  "sec": 87,
+  "mb": 5.6,
+  "k": "",
+  "u": "https://yehchenhsuan.github.io/P2_Word_Reveal_3D/"
  },
  {
   "b": "P2",
@@ -391,6 +451,16 @@
  },
  {
   "b": "其他",
+  "n": "幽靈快手美語",
+  "pg": "",
+  "id": "2528ba8a51",
+  "sec": 94,
+  "mb": 6.5,
+  "k": "開口說",
+  "u": "https://esl-game-portal.pages.dev/games/ghost-blitz-attic/"
+ },
+ {
+  "b": "其他",
   "n": "手勢射擊遊戲",
   "pg": "",
   "id": "5fc1c941ab",
@@ -428,6 +498,46 @@
   "mb": 9.9,
   "k": "鏡頭手勢",
   "u": "https://esl-game-portal.pages.dev/games/finger-blitz/"
+ },
+ {
+  "b": "其他",
+  "n": "星語神殿",
+  "pg": "",
+  "id": "730cb7b1c9",
+  "sec": 78,
+  "mb": 7.9,
+  "k": "開口說",
+  "u": "https://esl-game-portal.pages.dev/games/celestial-lexicon/"
+ },
+ {
+  "b": "其他",
+  "n": "泥巴小豬農場",
+  "pg": "",
+  "id": "681b849323",
+  "sec": 102,
+  "mb": 7.9,
+  "k": "開口說",
+  "u": "https://esl-game-portal.pages.dev/games/pig-pile-farm/"
+ },
+ {
+  "b": "其他",
+  "n": "空中以太魔杖",
+  "pg": "",
+  "id": "d9b16c4a58",
+  "sec": 92,
+  "mb": 5.4,
+  "k": "鏡頭手勢",
+  "u": "https://esl-game-portal.pages.dev/games/aether-wand/"
+ },
+ {
+  "b": "其他",
+  "n": "立體迷宮魔方",
+  "pg": "",
+  "id": "736289d743",
+  "sec": 71,
+  "mb": 4.4,
+  "k": "鏡頭手勢",
+  "u": "https://esl-game-portal.pages.dev/games/mystic-vault/"
  },
  {
   "b": "其他",
