@@ -501,6 +501,16 @@
  },
  {
   "b": "其他",
+  "n": "句子積木過河冒險",
+  "pg": "",
+  "id": "c2eb225819",
+  "sec": 88,
+  "mb": 4.8,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/sentence-block-crossing/"
+ },
+ {
+  "b": "其他",
   "n": "單字衝刺跑酷",
   "pg": "",
   "id": "9d29ff7c11",
@@ -548,6 +558,16 @@
   "mb": 5.5,
   "k": "開口說",
   "u": "https://esl-game-portal.pages.dev/games/pet-soundwave-adventure/"
+ },
+ {
+  "b": "其他",
+  "n": "幸運輪盤神秘箱",
+  "pg": "",
+  "id": "65634c8f03",
+  "sec": 81,
+  "mb": 5.2,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/lucky-wheel-mystery/"
  },
  {
   "b": "其他",
@@ -608,6 +628,16 @@
   "mb": 10.5,
   "k": "",
   "u": "https://esl-game-portal.pages.dev/games/voxel-word-rally/"
+ },
+ {
+  "b": "其他",
+  "n": "星光記憶競技場",
+  "pg": "",
+  "id": "c2acc775a6",
+  "sec": 83,
+  "mb": 5.2,
+  "k": "",
+  "u": "https://esl-game-portal.pages.dev/games/spatial-memory-pairs/"
  },
  {
   "b": "其他",
@@ -738,6 +768,26 @@
   "mb": 4.4,
   "k": "鏡頭手勢",
   "u": "https://esl-game-portal.pages.dev/games/mystic-vault/"
+ },
+ {
+  "b": "其他",
+  "n": "美語教材護照（33 冊課本遊戲）",
+  "pg": "",
+  "id": "a71d9a06b6",
+  "sec": 90,
+  "mb": 5.2,
+  "k": "",
+  "u": "https://esl-learning-games.pages.dev/"
+ },
+ {
+  "b": "其他",
+  "n": "自然博物館",
+  "pg": "",
+  "id": "5ae6cf63ea",
+  "sec": 118,
+  "mb": 12.0,
+  "k": "",
+  "u": "https://yehchenhsuan.github.io/3d-museum-games/"
  },
  {
   "b": "其他",
