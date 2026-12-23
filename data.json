@@ -31,6 +31,16 @@
  },
  {
   "b": "V1",
+  "n": "祭典太鼓節奏唸唱",
+  "pg": "12–15",
+  "id": "e9eee01f2c",
+  "sec": 88,
+  "mb": 6.3,
+  "k": "",
+  "u": "https://esl-v1-3-9wth.pages.dev/v1-festival-taiko-chant-c87m3/"
+ },
+ {
+  "b": "V1",
   "n": "視訊單字泡泡破破樂",
   "pg": "",
   "id": "05da60afff",
@@ -61,6 +71,26 @@
  },
  {
   "b": "V2",
+  "n": "皮影戲小劇場",
+  "pg": "8–11",
+  "id": "1c9cb7a5ed",
+  "sec": 97,
+  "mb": 4.8,
+  "k": "",
+  "u": "https://esl-v1-3-9wth.pages.dev/v2-shadow-puppet-theatre-cgavr/"
+ },
+ {
+  "b": "V2",
+  "n": "蠟筆早晨日記",
+  "pg": "2–7",
+  "id": "580ea08865",
+  "sec": 93,
+  "mb": 6.2,
+  "k": "",
+  "u": "https://esl-v1-3-9wth.pages.dev/v2-crayon-morning-diary-h7c6z/"
+ },
+ {
+  "b": "V2",
   "n": "視訊單字泡泡破破樂",
   "pg": "",
   "id": "d60c08a572",
@@ -68,6 +98,26 @@
   "mb": 5.8,
   "k": "鏡頭手勢",
   "u": "https://yehchenhsuan.github.io/V2_Bubble_Pop/"
+ },
+ {
+  "b": "V3",
+  "n": "形狀色彩甜點烘焙坊",
+  "pg": "12–17",
+  "id": "14e14a8429",
+  "sec": 104,
+  "mb": 6.2,
+  "k": "",
+  "u": "https://esl-v1-3-9wth.pages.dev/v3-shape-color-bakery-24nwu/"
+ },
+ {
+  "b": "V3",
+  "n": "彩繪玻璃調色屋",
+  "pg": "2–11",
+  "id": "5532f60902",
+  "sec": 103,
+  "mb": 5.2,
+  "k": "",
+  "u": "https://esl-v1-3-9wth.pages.dev/v3-stained-glass-colors-vyfr3/"
  },
  {
   "b": "V3",
